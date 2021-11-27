@@ -40,3 +40,4 @@ public class Tests : PageTest
             .Should().HaveElementInnerText("header > div > h1", "Playwright enables reliable end-to-end testing for modern web apps.");
     }
 }
+```
