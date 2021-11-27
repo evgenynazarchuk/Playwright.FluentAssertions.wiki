@@ -27,17 +27,21 @@ using Microsoft.Playwright.NUnit;
 using Playwright.Synchronous;
 using Playwright.FluentAssertions;
 
-namespace PlaywrightNUnitDemo
-{
-    public class Tests : PageTest
-    {
+using NUnit.Framework;
+using Microsoft.Playwright.NUnit;
+using Playwright.Synchronous;
+using Playwright.FluentAssertions;
 
-        [Test]
-        public void Test1()
-        {
-            Page.Goto("https://playwright.dev/dotnet");
-            Page.Should().HaveTitle("Fast and reliable end-to-end testing for modern web apps | Playwright .NET")
-                .Should().HaveElementInnerText("header > div > h1", "Playwright enables reliable end-to-end testing for modern web apps.");
-        }
+namespace PlaywrightNUnitDemo;
+
+public class Tests : PageTest
+{
+
+    [Test]
+    public void Test1()
+    {
+        Page.Goto("https://playwright.dev/dotnet");
+        Page.Should().HaveTitle("Fast and reliable end-to-end testing for modern web apps | Playwright .NET")
+            .Should().HaveElementInnerText("header > div > h1", "Playwright enables reliable end-to-end testing for modern web apps.");
     }
 }
