@@ -2,7 +2,7 @@ Welcome to the Playwright.FluentAssertions wiki!
 
 # Installation
 
-Create a console project and add the Playwright dependency.
+Create a test project and add the Playwright dependency.
 
 Run commands:
 
