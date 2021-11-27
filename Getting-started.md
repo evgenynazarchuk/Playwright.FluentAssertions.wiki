@@ -201,4 +201,51 @@ HaveNotElementAttribute
 
 HaveElementAttributeValue
 
+## Methods for ILocator
+BeChecked
+
+BeNotChecked
+
+BeDisabled
+
+BeNotDisabled
+
+BeEditable
+
+BeNotEditable
+
+BeEnabled
+
+BeNotEnabled
+
+BeHidden
+
+BeNotHidden
+
+BeVisible
+
+BeNotVisible
+
+BeTextContent
+
+BeNotTextContent
+
+BeInnerHTML
+
+BeNotInnerHTML
+
+BeInnerText
+
+BeNotInnerText
+
+BeInputValue
+
+BeNotInputValue
+
+BeAttribute
+
+BeNotAttribute
+
+BeAttributeValue
+
 
