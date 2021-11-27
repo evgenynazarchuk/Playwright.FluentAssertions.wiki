@@ -124,27 +124,27 @@ BeVisible
 
 BeNotVisible
 
-BeTextContent
+HaveTextContent
 
-BeNotTextContent
+HaveNotTextContent
 
-BeInnerHTML
+HaveInnerHTML
 
-BeNotInnerHTML
+HaveNotInnerHTML
 
-BeInnerText
+HaveInnerText
 
-BeNotInnerText
+HaveNotInnerText
 
-BeInputValue
+HaveInputValue
 
-BeNotInputValue
+HaveNotInputValue
 
-BeAttribute
+HaveAttribute
 
-BeNotAttribute
+HaveNotAttribute
 
-BeAttributeValue
+HaveAttributeValue
 
 ## Methods for IFrame
 HaveTitle
@@ -226,26 +226,26 @@ BeVisible
 
 BeNotVisible
 
-BeTextContent
+HaveTextContent
 
-BeNotTextContent
+HaveNotTextContent
 
-BeInnerHTML
+HaveInnerHTML
 
-BeNotInnerHTML
+HaveNotInnerHTML
 
-BeInnerText
+HaveInnerText
 
-BeNotInnerText
+HaveNotInnerText
 
-BeInputValue
+HaveInputValue
 
-BeNotInputValue
+HaveNotInputValue
 
-BeAttribute
+HaveAttribute
 
-BeNotAttribute
+HaveNotAttribute
 
-BeAttributeValue
+HaveAttributeValue
 
 
