@@ -27,11 +27,6 @@ using Microsoft.Playwright.NUnit;
 using Playwright.Synchronous;
 using Playwright.FluentAssertions;
 
-using NUnit.Framework;
-using Microsoft.Playwright.NUnit;
-using Playwright.Synchronous;
-using Playwright.FluentAssertions;
-
 namespace PlaywrightNUnitDemo;
 
 public class Tests : PageTest
