@@ -14,7 +14,7 @@ Run commands:
 
 `dotnet add package Playwright.Synchronous --version 1.17.0.2`
 
-`dotnet add package Playwright.FluentAssertions --version 1.17.0.1`
+`dotnet add package Playwright.FluentAssertions --version 1.17.0.2`
 
 `playwright install`
 
