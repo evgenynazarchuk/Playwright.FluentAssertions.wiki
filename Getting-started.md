@@ -36,8 +36,7 @@ namespace PlaywrightNUnitDemo
         public void Test1()
         {
             Page.Goto("https://playwright.dev/dotnet");
-            Page
-                .Should().HaveTitle("Fast and reliable end-to-end testing for modern web apps | Playwright .NET")
+            Page.Should().HaveTitle("Fast and reliable end-to-end testing for modern web apps | Playwright .NET")
                 .Should().HaveElementInnerText("header > div > h1", "Playwright enables reliable end-to-end testing for modern web apps.");
         }
     }
