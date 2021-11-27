@@ -27,7 +27,7 @@ using Microsoft.Playwright.NUnit;
 using Playwright.Synchronous;
 using Playwright.FluentAssertions;
 
-namespace PlaywrightNunitDemo
+namespace PlaywrightNUnitDemo
 {
     public class Tests : PageTest
     {
