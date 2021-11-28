@@ -53,7 +53,8 @@ public class Tests : PageTest
         Page.QuerySelector("input[placeholder='Search']")!
             .Should().BeEditable();
     }
-}```
+}
+```
 
 # Fluent assertions methods
 ## Methods for IPage
