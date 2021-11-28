@@ -12,8 +12,6 @@ Run commands:
 
 `dotnet add package Microsoft.Playwright.NUnit --version 1.17.0`
 
-`dotnet add package Playwright.Synchronous --version 1.17.0.4`
-
 `dotnet add package Playwright.FluentAssertions --version 1.17.0.4`
 
 `playwright install`
