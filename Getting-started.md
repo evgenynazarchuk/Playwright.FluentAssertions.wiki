@@ -35,12 +35,25 @@ public class Tests : PageTest
     [Test]
     public void Test1()
     {
-        Page.Goto("https://playwright.dev/dotnet");
-        Page.Should().HaveTitle("Fast and reliable end-to-end testing for modern web apps | Playwright .NET")
-            .Should().HaveElementInnerText("header > div > h1", "Playwright enables reliable end-to-end testing for modern web apps.");
+        Page.Goto("https://playwright.dev/dotnet")
+
+            .Should().HaveTitle("Fast and reliable end-to-end testing for modern web apps | Playwright .NET")
+            .Should().HaveElementInnerText("header > div > h1", "Playwright enables reliable end-to-end testing for modern web apps.")
+
+            .Should().HaveElementAttributeValue("body", "style", "overflow: visible")
+            .Should().HaveElementComputedStyle("body", "color", "rgb(245, 246, 247)")
+            .Should().HaveElementComputedStyle("body", "fontFamily", "system-ui, -apple-system, \"Segoe UI\", Roboto, Ubuntu, Cantarell, \"Noto Sans\", sans-serif, BlinkMacSystemFont, \"Segoe UI\", Helvetica, Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\"")
+
+            .Should().HaveCheckedElement("input[class='react-toggle-screenreader-only']");
+
+        Page.Click("div[class='react-toggle-track']")
+            .Should().HaveNotCheckedElement("input[class='react-toggle-screenreader-only']")
+            .Should().HaveElementComputedStyle("body", "color", "rgb(28, 30, 33)");
+
+        Page.QuerySelector("input[placeholder='Search']")!
+            .Should().BeEditable();
     }
-}
-```
+}```
 
 # Fluent assertions methods
 ## Methods for IPage
@@ -52,29 +65,29 @@ HaveContent
 
 HaveNotContent
 
-HaveElementChecked
+HaveCheckedElement
 
-HaveNotElementChecked
+HaveNotCheckedElement
 
-HaveElementDisabled
+HaveDisabledElement
 
-HaveNotElementDisabled
+HaveNotDisabledElement
 
-HaveElementEditable
+HaveEditableElement
 
-HaveNotElementEditable
+HaveNotEditableElement
 
-HaveElementEnabled
+HaveEnabledElement
 
-HaveNotElementEnabled
+HaveNotEnabledElement
 
-HaveElementHidden
+HaveHiddenElement
 
-HaveNotElementHidden
+HaveNotHiddenElement
 
-HaveElementVisible
+HaveVisibleElement
 
-HaveNotElementVisible
+HaveNotVisibleElement
 
 HaveElementTextContent
 
@@ -98,6 +111,7 @@ HaveNotElementAttribute
 
 HaveElementAttributeValue
 
+HaveElementComputedStyle
 
 ## Methods for IElementHandle
 BeChecked
@@ -146,6 +160,8 @@ HaveNotAttribute
 
 HaveAttributeValue
 
+HaveComputedStyle
+
 ## Methods for IFrame
 HaveTitle
 
@@ -155,29 +171,29 @@ HaveContent
 
 HaveNotContent
 
-HaveElementChecked
+HaveCheckedElement
 
-HaveNotElementChecked
+HaveNotCheckedElement
 
-HaveElementDisabled
+HaveDisabledElement
 
-HaveNotElementDisabled
+HaveNotDisabledElement
 
-HaveElementEditable
+HaveEditableElement
 
-HaveNotElementEditable
+HaveNotEditableElement
 
-HaveElementEnabled
+HaveEnabledElement
 
-HaveNotElementEnabled
+HaveNotEnabledElement
 
-HaveElementHidden
+HaveHiddenElement
 
-HaveNotElementHidden
+HaveNotHiddenElement
 
-HaveElementVisible
+HaveVisibleElement
 
-HaveNotElementVisible
+HaveNotVisibleElement
 
 HaveElementTextContent
 
