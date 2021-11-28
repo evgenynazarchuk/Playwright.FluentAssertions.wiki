@@ -29,7 +29,6 @@ namespace PlaywrightNUnitDemo;
 
 public class Tests : PageTest
 {
-
     [Test]
     public void Test1()
     {
