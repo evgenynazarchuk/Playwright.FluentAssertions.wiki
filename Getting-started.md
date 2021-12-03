@@ -10,7 +10,9 @@ Run commands:
 
 `cd PlaywrightTests`
 
-`dotnet add package Microsoft.Playwright.NUnit --version 1.17.0`
+`dotnet add package Microsoft.Playwright --version 1.17.2`
+
+`dotnet add package Microsoft.Playwright.NUnit --version 1.17.2`
 
 `dotnet add package Playwright.FluentAssertions --version 1.17.0.4`
 
